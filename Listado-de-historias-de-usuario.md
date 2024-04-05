@@ -2,8 +2,8 @@
 
 Código | Nombre | Descripción | Responsable de detallar la historia
 -- | -- | -- | --
-[HU001](#HU001) |  |  | 
-[HU002](#HU002) |  |  | 
+[HU001](#HU001) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | John Pardo
+[HU002](#HU002) | Consultar la información de tallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | John Pardo
 [HU003](#HU003) |  |  | 
 [HU004](#HU004) |  |  | 
 [HU005](#HU005) | Consultar el listado de coleccionistas | **Como** usuario visitante **quiero** consultar el listado de coleccionistas **para** seleccionar el que mas me interese | Eduar Romero
