@@ -13,4 +13,4 @@
 
 ## Tablero de desarrollo
 
-[Vinculo Jira](https://cortaestanciabusters.atlassian.net/jira/software/projects/VIN/boards/4)
+[Vinculo Jira](https://cortaestanciabusters.atlassian.net/jira/software/projects/VIN/boards/4/backlog)
