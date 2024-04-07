@@ -10,4 +10,8 @@ La definición del backlog, la estimación de esfuerzo y los prototipos de dise�
 
 ## Normas y flujo de trabajo
 
-Para conocer todas las normas establecidas para las reuniones del equipo y flujo de trabajo seguir el vinculo: [Vinculo](Normas-y-flujo-de-trabajo)
+Para conocer todas las normas establecidas para las reuniones del equipo y flujo de trabajo seguir el vinculo: [Vínculo](Normas-y-flujo-de-trabajo)
+
+## Planeación
+
+Se realiza un mapa de historia de usuario para la planeación del proyecto: [Vínculo](https://drive.google.com/file/d/174SIRHvxPGcUlk-iWoZCshSslcKszuTW/view?usp=sharing)
