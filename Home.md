@@ -1,5 +1,5 @@
 ## Proyecto Aplicación “Vinilos”
-## Equipo xx
+## Equipo 11
 
 ### Integrantes
 
