@@ -11,3 +11,6 @@ Código | Nombre | Descripción | Responsable de detallar la historia
 [HU007](#HU007) |  |  | 
 [HU008](#HU008) |  |  | 
 [HU009](#HU009) |  |  | 
+
+Para mayor detalle por favor ingrese a: 
+[Vinculo Jira](https://cortaestanciabusters.atlassian.net/jira/software/projects/VIN/boards/4/backlog)
