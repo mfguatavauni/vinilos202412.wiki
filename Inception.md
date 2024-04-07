@@ -15,3 +15,7 @@ Para conocer todas las normas establecidas para las reuniones del equipo y flujo
 ## Planeación
 
 Se realiza un mapa de historia de usuario para la planeación del proyecto: [Vínculo](https://drive.google.com/file/d/174SIRHvxPGcUlk-iWoZCshSslcKszuTW/view?usp=sharing)
+
+## Diseño y construcción
+
+Para el diseño se utilizo la herramienta Figma: [Vínculo](https://www.figma.com/file/lvlPsUbcgxYRq2JqqBw6Na/vinilos-UI?type=design&node-id=0%3A1&mode=design&t=KvmuWz65icbcc5hJ-1)
