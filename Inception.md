@@ -18,4 +18,6 @@ Se realiza un mapa de historia de usuario para la planeación del proyecto: [Ví
 
 ## Diseño y construcción
 
-Para el diseño se utilizo la herramienta Figma: [Vínculo](https://www.figma.com/file/lvlPsUbcgxYRq2JqqBw6Na/vinilos-UI?type=design&node-id=1%3A2&mode=design&t=KvmuWz65icbcc5hJ-1)
+Para el diseño se utilizo la herramienta Figma: [Vínculo Proyecto](https://www.figma.com/file/lvlPsUbcgxYRq2JqqBw6Na/vinilos-UI?type=design&node-id=1%3A2&mode=design&t=KvmuWz65icbcc5hJ-1)
+
+Para el diseño se utilizo la herramienta Figma: [Vínculo Prototipo](https://www.figma.com/community/file/1358955421183088918)
