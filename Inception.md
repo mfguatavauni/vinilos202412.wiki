@@ -1,7 +1,8 @@
 ## Evidencias de las reuniones
 
 * [Semana 1](https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/EcDi8q8hgdVDlX-jFSLFFQsBuvc2zZgpz_9fAgzDS9_Eng?e=6fgq3d)
-* Semana 2
+* [Semana 2 - Reunión 1](https://youtu.be/y_dihJ-D8L0)
+* [Semana 2 - Reunión 2](https://youtu.be/zcDpAKCX8a0)
 
 ## Tablero de desarrollo
 
