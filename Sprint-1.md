@@ -10,7 +10,7 @@
 ## Historias de Usuario
 
 * [S1 Documento de arquitectura](#Arquitectura)
-* [S1 Estrategia de pruebas](https://uniandes-my.sharepoint.com/:f:/g/personal/j_pardog_uniandes_edu_co/Eil-YVaNrkVKk28RYCiRtdEBdH8hlqpyScGNj_-_5MdYsQ?e=bk3p1O)
+* [S1 Estrategia de pruebas](#Estrategia de pruebas)
 * [S1 Artefactos de pruebas](S1-Artefactos-de-pruebas)
 * [S1 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
 
@@ -31,7 +31,9 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 
 ### Estrategia de pruebas
 Para el caso de la estrategia de pruebas, se realizó una distribución y asignación de recursos y esfuerzos para la aplicación de pruebas E2E manuales y pruebas automatizadas haciendo uso de APIs de automatización, el documento lo podrá visualizar en el siguiente enlace:
+
 https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ERLmcMbLEQxBgPpA9Wy8xZ8BjEtqjlL9Izy2JFLo5NfWUQ?e=r2V5f3
+
 Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
 ## Retrospectiva
