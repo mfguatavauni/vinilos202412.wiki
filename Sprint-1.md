@@ -10,7 +10,7 @@
 ## Historias de Usuario
 
 * [S1 Documento de arquitectura](#Arquitectura)
-* [S1 Estrategia de pruebas](#Estrategia de pruebas)
+* [S1 Estrategia de pruebas](#Estrategia-de-pruebas)
 * [S1 Artefactos de pruebas](S1-Artefactos-de-pruebas)
 * [S1 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
 
