@@ -11,7 +11,7 @@
 
 * [S1 Documento de arquitectura](#Arquitectura)
 * [S1 Estrategia de pruebas](#Estrategia-de-pruebas)
-* [S1 Artefactos de pruebas](S1-Artefactos-de-pruebas)
+* [S1 Artefactos de pruebas](#Artefactos-de-pruebas)
 * [S1 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
 
 ### Arquitectura
@@ -33,6 +33,13 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 Para el caso de la estrategia de pruebas, se realizó una distribución y asignación de recursos y esfuerzos para la aplicación de pruebas E2E manuales y pruebas automatizadas haciendo uso de APIs de automatización, el documento lo podrá visualizar en el siguiente enlace:
 
 https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ERLmcMbLEQxBgPpA9Wy8xZ8BjEtqjlL9Izy2JFLo5NfWUQ?e=r2V5f3
+
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+### Artefactos de pruebas
+Para el caso de los artefactos de prueba, se documentaron los escenarios de pruebas E2E manuales y automatizados a través de una matriz; con la ejecución de estos escenarios de prueba pudimos identificar algunos issues que fueron reportados en JIRA, estos issues también se encuentran relacionados en la matriz junto con el vídeo de evidencia de la ejecución y reusltados de la prueba. Dicha matriz la pueden encontrar en:
+
+https://uniandes-my.sharepoint.com/:x:/g/personal/j_pardog_uniandes_edu_co/EZosR-7gj1BNllnNTNfAwE0BCgXsr7xWc2cbAX4R5dgKEQ?e=yZ7b38
 
 Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
