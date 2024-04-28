@@ -54,7 +54,7 @@ El listado de pruebas contiene evidencias de la ejecución de pruebas construida
 
 * [Script 2 - CatalogoAlbumesTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBjJpdyEdH4LF1OBFwCKhDfA?e=gf6Nbg)
 
-*[Script 2 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
+* [Script 2 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
 
 ![image](https://github.com/mfguatavauni/vinilos202412/assets/142058726/61c3beb9-aed8-4cfa-86ec-8b6b87598335)
 
