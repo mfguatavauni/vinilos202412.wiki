@@ -61,4 +61,4 @@ El listado de pruebas contiene evidencias de la ejecución de pruebas construida
 
 ## Retrospectiva
 
-* [Vínculo]()
+* [Vínculo](https://youtu.be/21CPgE8-pno)
