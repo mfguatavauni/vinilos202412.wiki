@@ -5,7 +5,7 @@
 
 ## APK
 
-[Vínculo]()
+[Vínculo](https://github.com/mfguatavauni/vinilos202412/blob/main/app.apk)
 
 ## Historias de Usuario
 
