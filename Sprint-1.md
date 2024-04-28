@@ -5,7 +5,7 @@
 
 ## APK
 
-[Vínculo](https://github.com/mfguatavauni/vinilos202412/blob/main/app.apk)
+[Vínculo](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EZZ6fT0xMZtDkKP5QO-_mEwBuUH6tY4ONz6rHYXbfWpZHA?e=nMaClx)
 
 ## Historias de Usuario
 
