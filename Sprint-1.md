@@ -7,6 +7,11 @@
 
 [Vínculo](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EZZ6fT0xMZtDkKP5QO-_mEwBuUH6tY4ONz6rHYXbfWpZHA?e=nMaClx)
 
+### APK en ejecución
+
+https://github.com/mfguatavauni/vinilos202412/assets/142758558/b2651f24-8a56-4dd3-9c94-c996d4d401fc
+
+
 ## Historias de Usuario
 
 * [S1 Documento de arquitectura](#Arquitectura)
