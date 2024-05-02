@@ -1,0 +1,60 @@
+## Evidencias de las reuniones
+
+* [Semana 5]()
+* [Semana 6]()
+
+## APK
+
+[Vínculo]()
+
+## Historias de Usuario
+
+* [S1 Documento de arquitectura](#Arquitectura)
+* [S1 Estrategia de pruebas](#Estrategia-de-pruebas)
+* [S1 Artefactos de pruebas](#Artefactos-de-pruebas)
+* [S1 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
+
+### Arquitectura
+
+A continuación, se presenta algunos diagramas de arquitectura que permiten identificar algunas decisiones de diseño y la estructura de la aplicacción desde algunos puntos de vista.
+
+#### Diagrama de Clases
+
+
+#### Diagrama de Paquetes
+
+
+#### Modelo de Componentes
+![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/aef3bcbf-445d-4b50-8170-188ddb1fdaa9)
+
+#### Modelo de GUI
+![Modelo GUI Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/2f3f8c11-51d0-4d42-a81a-5948c03511b8)
+
+### Estrategia de pruebas
+Para el caso de la estrategia de pruebas, se realizó una distribución y asignación de recursos y esfuerzos para la aplicación de pruebas E2E manuales y pruebas automatizadas haciendo uso de APIs de automatización, el documento lo podrá visualizar en el siguiente enlace:
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ERLmcMbLEQxBgPpA9Wy8xZ8BjEtqjlL9Izy2JFLo5NfWUQ?e=r2V5f3
+
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+### Artefactos de pruebas
+Para el caso de los artefactos de prueba, se documentaron los escenarios de pruebas E2E manuales y automatizados a través de una matriz; con la ejecución de estos escenarios de prueba pudimos identificar algunos issues que fueron reportados en JIRA, estos issues también se encuentran relacionados en la matriz junto con el vídeo de evidencia de la ejecución y reusltados de la prueba. Dicha matriz la pueden encontrar en:
+
+https://uniandes-my.sharepoint.com/:x:/g/personal/j_pardog_uniandes_edu_co/EZosR-7gj1BNllnNTNfAwE0BCgXsr7xWc2cbAX4R5dgKEQ?e=yZ7b38
+
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+El listado de pruebas contiene evidencias de la ejecución de pruebas construidas mediante APIs de automatización, para lo cual se comparte enlaces directos a los archivos de script de pruebas con Espresso.
+
+* [Script 1 - RecyclerViewItemCountAssertion.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EQGGzKlQZtVKgK9mFDkKy6IBESgwvP2nnO-8F7YxkOUiRw?e=qfvzzh)
+
+* [Script 2 - CatalogoAlbumesTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBjJpdyEdH4LF1OBFwCKhDfA?e=gf6Nbg)
+
+* [Script 2 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
+
+![image](https://github.com/mfguatavauni/vinilos202412/assets/142058726/61c3beb9-aed8-4cfa-86ec-8b6b87598335)
+
+
+## Retrospectiva
+
+* [Vínculo]()
