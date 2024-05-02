@@ -20,8 +20,11 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 
 #### Diagrama de Clases
 
+![diagrama de clases](https://github.com/mfguatavauni/vinilos202412/assets/142058726/97b98b45-5e56-4cd2-81a5-fc91065b6506)
 
 #### Diagrama de Paquetes
+
+![Diagrama-Paquetes](https://github.com/mfguatavauni/vinilos202412/assets/142058726/e1ffd19c-5166-4205-913c-f6b02870a05b)
 
 
 #### Modelo de Componentes
@@ -45,15 +48,6 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/j_pardog_uniandes_edu_co/EZosR
 Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
 El listado de pruebas contiene evidencias de la ejecución de pruebas construidas mediante APIs de automatización, para lo cual se comparte enlaces directos a los archivos de script de pruebas con Espresso.
-
-* [Script 1 - RecyclerViewItemCountAssertion.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EQGGzKlQZtVKgK9mFDkKy6IBESgwvP2nnO-8F7YxkOUiRw?e=qfvzzh)
-
-* [Script 2 - CatalogoAlbumesTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBjJpdyEdH4LF1OBFwCKhDfA?e=gf6Nbg)
-
-* [Script 2 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
-
-![image](https://github.com/mfguatavauni/vinilos202412/assets/142058726/61c3beb9-aed8-4cfa-86ec-8b6b87598335)
-
 
 ## Retrospectiva
 
