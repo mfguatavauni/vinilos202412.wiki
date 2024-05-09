@@ -1,7 +1,7 @@
 ## Evidencias de las reuniones
 
 * [Semana 5](https://youtu.be/2sowDd9sxiM)
-* [Semana 6]()
+* [Semana 6](https://youtu.be/5CLtJU5NG7w)
 
 ## APK
 
