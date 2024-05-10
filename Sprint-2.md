@@ -49,6 +49,14 @@ Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
 El listado de pruebas contiene evidencias de la ejecución de pruebas construidas mediante APIs de automatización, para lo cual se comparte enlaces directos a los archivos de script de pruebas con Espresso.
 
+* [Script 1 - RecyclerViewItemCountAssertion.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EQGGzKlQZtVKgK9mFDkKy6IBESgwvP2nnO-8F7YxkOUiRw?e=qfvzzh)
+
+* [Script 2 - CatalogoAlbumesTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBjJpdyEdH4LF1OBFwCKhDfA?e=gf6Nbg)
+
+* [Script 3 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
+
+* [Script 4 - DetalleAlbumActivityTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EYfe_C6fMTtEl_or69QOLRcBkW97ulEvLaFK6-wtrZUk2A?e=IGAYrR)
+
 ## Retrospectiva
 
-* [Vínculo]()
+* [Vínculo](https://youtu.be/byeZSKWhVu0)
