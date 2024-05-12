@@ -75,14 +75,13 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EahaC
 3. Motorola g100
 https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fcNdXzc1DsBhC2TpfYigBSaG0NkTFtyCYdxJubq8u0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cMXgu8
 
-## Retrospectiva
-
-* [Vínculo](https://youtu.be/byeZSKWhVu0)
-
-## Reflexión velocidad de la iteración
-
 ## Reflexión velocidad de la iteración
 
 De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entre los miembros del grupo para alcanzar el objetivo de los puntos de historia de usuarios estimados; sin embargo, hubo falencias en la actualización del estado de las actividades lo cual se realizó de manera posterior y no en tiempo real.
 
 ![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
+
+
+## Retrospectiva
+
+* [Vínculo](https://youtu.be/byeZSKWhVu0)
