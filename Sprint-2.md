@@ -81,11 +81,11 @@ De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entr
 ![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
 
 ## Análisis de código Lint
-# Rama: Feature Ajustes-Lint
+## Rama: Feature Ajustes-Lint
 
 ![image](https://github.com/mfguatavauni/vinilos202412/assets/142179438/6eeddc15-8473-45c1-b491-16d33b5a45a0)
 
-# Micro Optimizaciones realizadas para priorizar el performance
+## Micro Optimizaciones realizadas para priorizar el performance
 * Se revisan los 23 warning de performance
 * Validacion de ingreso contra los binding eliminando la necesidad de variables intermedias
 * Se elemininan recursos no utilizados en imágenes
