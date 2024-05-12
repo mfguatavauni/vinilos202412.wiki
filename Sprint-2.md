@@ -5,7 +5,7 @@
 
 ## APK
 
-[Vínculo]()
+[Vínculo](https://uniandes-my.sharepoint.com/:f:/g/personal/j_pardog_uniandes_edu_co/Err-UpOS0fFMo-yzsbuuvGgBYDmsAKbmFdFXeGpr4OVDdA?e=aPUHSp)
 
 ## Historias de Usuario
 
