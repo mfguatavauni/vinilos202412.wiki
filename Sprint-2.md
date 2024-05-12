@@ -81,4 +81,8 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fc
 
 ## Reflexión velocidad de la iteración
 
-![image](https://github.com/mfguatavauni/vinilos202412/assets/142758558/413558aa-3850-4673-8907-8b3473a44f8b)
+## Reflexión velocidad de la iteración
+
+De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entre los miembros del grupo para alcanzar el objetivo de los puntos de historia de usuarios estimados; sin embargo, hubo falencias en la actualización del estado de las actividades lo cual se realizó de manera posterior y no en tiempo real.
+
+![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
