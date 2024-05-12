@@ -13,6 +13,7 @@
 * [S2 Estrategia de pruebas](#Estrategia-de-pruebas)
 * [S2 Artefactos de pruebas](#Artefactos-de-pruebas)
 * [S2 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
+* [S2 Reflexión de velocidad la iteración](#Reflexión-velocidad-de-la-iteración)
 
 ### Arquitectura
 
@@ -77,3 +78,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fc
 ## Retrospectiva
 
 * [Vínculo](https://youtu.be/byeZSKWhVu0)
+
+## Reflexión velocidad de la iteración
+
+![image](https://github.com/mfguatavauni/vinilos202412/assets/142758558/413558aa-3850-4673-8907-8b3473a44f8b)
