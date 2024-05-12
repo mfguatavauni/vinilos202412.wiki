@@ -61,6 +61,16 @@ El listado de pruebas contiene evidencias de la ejecución de pruebas construida
 
 * [Script 6 - CatalogoColeccionistasTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBhTAuPyR_EW5FeJrWK8woBg?e=r5egxk)
 
+### Pruebas de fragmentación en dispositivos fisicos y virtuales
+
+Para el caso se realizó la pruebas en dos dispositivos fisicos sin presentar novedades en su funcionamiento. (Recuerde previamente iniciar sesión con una cuenta UniAndes)
+
+1. Xiaomi Mi-A3
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EYTbjEdBulhBhi4uXaL7LbMBZSDKklWHCVrNnpEM4r2Q6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NvZxDu
+
+2. Vivo 25e
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EahaCDyKFTdGon84jFzmi2YBg1cZC5sAA8f1SIN77dxNAQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XjIdBc
+
 ## Retrospectiva
 
 * [Vínculo](https://youtu.be/byeZSKWhVu0)
