@@ -71,6 +71,9 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EYTbj
 2. Vivo 25e
 https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EahaCDyKFTdGon84jFzmi2YBg1cZC5sAA8f1SIN77dxNAQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XjIdBc
 
+3. Motorola g100
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fcNdXzc1DsBhC2TpfYigBSaG0NkTFtyCYdxJubq8u0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cMXgu8
+
 ## Retrospectiva
 
 * [Vínculo](https://youtu.be/byeZSKWhVu0)
