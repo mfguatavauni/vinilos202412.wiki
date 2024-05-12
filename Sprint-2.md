@@ -21,7 +21,7 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 
 #### Diagrama de Clases
 
-![diagrama de clases](https://github.com/mfguatavauni/vinilos202412/assets/142058726/97b98b45-5e56-4cd2-81a5-fc91065b6506)
+![image](https://github.com/mfguatavauni/vinilos202412/assets/142058726/ee779222-760b-4bf9-9648-2720ba221dc6)
 
 #### Diagrama de Paquetes
 
