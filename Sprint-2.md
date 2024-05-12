@@ -25,8 +25,7 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 
 #### Diagrama de Paquetes
 
-![Diagrama-Paquetes](https://github.com/mfguatavauni/vinilos202412/assets/142058726/e1ffd19c-5166-4205-913c-f6b02870a05b)
-
+![AppVinilosClases-diag](https://github.com/mfguatavauni/vinilos202412/assets/142058726/c1b558b9-00f2-4532-8de4-07d6ca00ff49)
 
 #### Modelo de Componentes
 ![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/aef3bcbf-445d-4b50-8170-188ddb1fdaa9)
