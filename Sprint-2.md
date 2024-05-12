@@ -9,10 +9,10 @@
 
 ## Historias de Usuario
 
-* [S1 Documento de arquitectura](#Arquitectura)
-* [S1 Estrategia de pruebas](#Estrategia-de-pruebas)
-* [S1 Artefactos de pruebas](#Artefactos-de-pruebas)
-* [S1 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
+* [S2 Documento de arquitectura](#Arquitectura)
+* [S2 Estrategia de pruebas](#Estrategia-de-pruebas)
+* [S2 Artefactos de pruebas](#Artefactos-de-pruebas)
+* [S2 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
 
 ### Arquitectura
 
@@ -56,6 +56,10 @@ El listado de pruebas contiene evidencias de la ejecución de pruebas construida
 * [Script 3 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
 
 * [Script 4 - DetalleAlbumActivityTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EYfe_C6fMTtEl_or69QOLRcBkW97ulEvLaFK6-wtrZUk2A?e=IGAYrR)
+
+* [Script 5 - CatalogoBandasTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERefB2Vh3s5Nv2zVjYh2lRUBsglnYdwJ1hMfdCH2feiJxQ?e=9pyKzV)
+
+* [Script 6 - CatalogoColeccionistasTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBhTAuPyR_EW5FeJrWK8woBg?e=r5egxk)
 
 ## Retrospectiva
 
