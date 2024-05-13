@@ -81,6 +81,11 @@ De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entr
 
 ![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
 
+## Perfilamiento
+
+Se realiza el siguiente análisis comparativo con los perfilamientos realizados sobre la app:  
+[Ver documento](https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ESjsfI9q1D1KiYcbemN1LEoB_-xBF9VHBXL4bwA8HU89CA?e=YvBtbh)
+
 ## Análisis de código Lint
 ## Rama: Feature Ajustes-Lint
 
