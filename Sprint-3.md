@@ -1,0 +1,107 @@
+## Evidencias de las reuniones
+
+* [Semana 7](https://youtu.be/aRJ1y1V7jCc)
+* [Semana 8]()
+
+## APK
+
+[Vínculo](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ES12ONtOlT1PkljnKABd-SEBpP73zy3epy_RR8UaWNjDXQ?e=1KS3QR)
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+## Historias de Usuario
+
+* [S2 Documento de arquitectura](#Arquitectura)
+* [S2 Estrategia de pruebas](#Estrategia-de-pruebas)
+* [S2 Artefactos de pruebas](#Artefactos-de-pruebas)
+* [S2 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
+* [S2 Reflexión de velocidad la iteración](#Reflexión-velocidad-de-la-iteración)
+
+### Arquitectura
+
+A continuación, se presenta algunos diagramas de arquitectura que permiten identificar algunas decisiones de diseño y la estructura de la aplicacción desde algunos puntos de vista.
+
+#### Diagrama de Clases
+
+![image](https://github.com/mfguatavauni/vinilos202412/assets/142058726/ee779222-760b-4bf9-9648-2720ba221dc6)
+
+#### Diagrama de Paquetes
+
+![AppVinilosClases-diag](https://github.com/mfguatavauni/vinilos202412/assets/142058726/c1b558b9-00f2-4532-8de4-07d6ca00ff49)
+
+#### Modelo de Componentes
+![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/aef3bcbf-445d-4b50-8170-188ddb1fdaa9)
+
+#### Modelo de GUI
+![Modelo GUI Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/2f3f8c11-51d0-4d42-a81a-5948c03511b8)
+
+### Estrategia de pruebas
+Para el caso de la estrategia de pruebas, se realizó una distribución y asignación de recursos y esfuerzos para la aplicación de pruebas E2E manuales y pruebas automatizadas haciendo uso de APIs de automatización, el documento lo podrá visualizar en el siguiente enlace:
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ERLmcMbLEQxBgPpA9Wy8xZ8BjEtqjlL9Izy2JFLo5NfWUQ?e=r2V5f3
+
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+### Artefactos de pruebas
+Para el caso de los artefactos de prueba, se documentaron los escenarios de pruebas E2E manuales y automatizados a través de una matriz; con la ejecución de estos escenarios de prueba pudimos identificar algunos issues que fueron reportados en JIRA, estos issues también se encuentran relacionados en la matriz junto con el vídeo de evidencia de la ejecución y reusltados de la prueba. Dicha matriz la pueden encontrar en:
+
+https://uniandes-my.sharepoint.com/:x:/g/personal/j_pardog_uniandes_edu_co/EZosR-7gj1BNllnNTNfAwE0BCgXsr7xWc2cbAX4R5dgKEQ?e=yZ7b38
+
+Recuerde previamente iniciar sesión con una cuenta UniAndes.
+
+El listado de pruebas contiene evidencias de la ejecución de pruebas construidas mediante APIs de automatización, para lo cual se comparte enlaces directos a los archivos de script de pruebas con Espresso.
+
+* [Script 1 - RecyclerViewItemCountAssertion.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EQGGzKlQZtVKgK9mFDkKy6IBESgwvP2nnO-8F7YxkOUiRw?e=qfvzzh)
+
+* [Script 2 - CatalogoAlbumesTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBjJpdyEdH4LF1OBFwCKhDfA?e=gf6Nbg)
+
+* [Script 3 - CrearAlbumTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERcmIgqc_19Pq6LTi4dbdqMBs7C82UOKFlqutld7fSBPMw?e=uuux74)
+
+* [Script 4 - DetalleAlbumActivityTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EYfe_C6fMTtEl_or69QOLRcBkW97ulEvLaFK6-wtrZUk2A?e=IGAYrR)
+
+* [Script 5 - CatalogoBandasTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/ERefB2Vh3s5Nv2zVjYh2lRUBsglnYdwJ1hMfdCH2feiJxQ?e=9pyKzV)
+
+* [Script 6 - CatalogoColeccionistasTest.java](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EfiZ-d8EkfRAkhT4YMMy_fsBhTAuPyR_EW5FeJrWK8woBg?e=r5egxk)
+
+### Pruebas de fragmentación en dispositivos fisicos y virtuales
+
+Para el caso se realizó la pruebas en dos dispositivos fisicos sin presentar novedades en su funcionamiento. (Recuerde previamente iniciar sesión con una cuenta UniAndes)
+
+1. Xiaomi Mi-A3
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EYTbjEdBulhBhi4uXaL7LbMBZSDKklWHCVrNnpEM4r2Q6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NvZxDu
+
+2. Vivo 25e
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/EahaCDyKFTdGon84jFzmi2YBg1cZC5sAA8f1SIN77dxNAQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XjIdBc
+
+3. Motorola g100
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fcNdXzc1DsBhC2TpfYigBSaG0NkTFtyCYdxJubq8u0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cMXgu8
+
+## Reflexión velocidad de la iteración
+
+De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entre los miembros del grupo para alcanzar el objetivo de los puntos de historia de usuarios estimados; sin embargo, hubo falencias en la actualización del estado de las actividades lo cual se realizó de manera posterior y no en tiempo real.
+
+![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
+
+## Perfilamiento
+
+Se realiza el siguiente análisis comparativo con los perfilamientos realizados sobre la app:  
+[Ver documento](https://uniandes-my.sharepoint.com/:w:/g/personal/j_pardog_uniandes_edu_co/ESjsfI9q1D1KiYcbemN1LEoB_-xBF9VHBXL4bwA8HU89CA?e=YvBtbh)
+
+## Análisis de código Lint
+## Rama: Feature Ajustes-Lint
+
+![image](https://github.com/mfguatavauni/vinilos202412/assets/142179438/6eeddc15-8473-45c1-b491-16d33b5a45a0)
+
+## Micro Optimizaciones realizadas para priorizar el performance
+* Se revisan los 23 warning de performance
+* Validacion de ingreso contra los binding eliminando la necesidad de variables intermedias
+* Se elemininan recursos no utilizados en imágenes
+* Se adicionan recomendaciones de navegabilidad
+* Se manejan todos los textos y colores desde values
+* Se eliminan layout anidados
+* Se eliminan mensajes “hardCode”
+
+
+
+## Retrospectiva
+
+* [Vínculo](https://youtu.be/byeZSKWhVu0)
