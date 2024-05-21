@@ -10,11 +10,11 @@ Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
 ## Historias de Usuario
 
-* [S2 Documento de arquitectura](#Arquitectura)
-* [S2 Estrategia de pruebas](#Estrategia-de-pruebas)
-* [S2 Artefactos de pruebas](#Artefactos-de-pruebas)
-* [S2 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
-* [S2 Reflexión de velocidad la iteración](#Reflexión-velocidad-de-la-iteración)
+* [S3 Documento de arquitectura](#Arquitectura)
+* [S3 Estrategia de pruebas](#Estrategia-de-pruebas)
+* [S3 Artefactos de pruebas](#Artefactos-de-pruebas)
+* [S3 Codigo fuente](https://github.com/mfguatavauni/vinilos202412)
+* [S3 Reflexión de velocidad la iteración](#Reflexión-velocidad-de-la-iteración)
 
 ### Arquitectura
 
