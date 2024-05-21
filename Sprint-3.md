@@ -104,4 +104,4 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 
 ## Retrospectiva
 
-* [Vínculo](https://youtu.be/byeZSKWhVu0)
+* [Vínculo]()
