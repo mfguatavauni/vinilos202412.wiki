@@ -29,7 +29,7 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 ![diagrama de paquetes_Sprint3](https://github.com/mfguatavauni/vinilos202412/assets/143090482/b3f2640d-5cee-44e4-9b16-7cf9b6749e29)
 
 #### Modelo de Componentes
-![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/b4ed3e0e-86ae-4535-8092-2a1e15491a4e)
+![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/76a35775-8230-4b64-8d01-5ec83a3944f0)
 
 #### Modelo de GUI
 ![Modelo GUI Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/2f3f8c11-51d0-4d42-a81a-5948c03511b8)
