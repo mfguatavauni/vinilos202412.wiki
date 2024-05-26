@@ -29,7 +29,7 @@ A continuación, se presenta algunos diagramas de arquitectura que permiten iden
 ![diagrama de paquetes_Sprint3](https://github.com/mfguatavauni/vinilos202412/assets/143090482/b3f2640d-5cee-44e4-9b16-7cf9b6749e29)
 
 #### Modelo de Componentes
-![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/aef3bcbf-445d-4b50-8170-188ddb1fdaa9)
+![Diagrama CC Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/b4ed3e0e-86ae-4535-8092-2a1e15491a4e)
 
 #### Modelo de GUI
 ![Modelo GUI Vinilos](https://github.com/mfguatavauni/vinilos202412/assets/142758558/2f3f8c11-51d0-4d42-a81a-5948c03511b8)
@@ -77,9 +77,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_pardog_uniandes_edu_co/ET4fc
 
 ## Reflexión velocidad de la iteración
 
-De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entre los miembros del grupo para alcanzar el objetivo de los puntos de historia de usuarios estimados; sin embargo, hubo falencias en la actualización del estado de las actividades lo cual se realizó de manera posterior y no en tiempo real.
+De acuerdo a la gráfica se logra identificar que hubo un trabajo constante entre los miembros del grupo para alcanzar el objetivo de los puntos de historia de usuarios estimados; sin embargo, hubo falencias en la actualización del estado de las actividades lo cual se realizó de manera posterior y no en tiempo real. Adicionalmente, las HU se dividen en tareas que fueron estimadas, pero, a nivel del tablero únicamente se visualiza para movimiento las HU, no las tareas, tema que dificulta ver el progreso de lass actividades en la linea de tiempo ya que hasta que se complete la HU se ve el movimiento a nivel del panel.
 
-![BurdownChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/95afd9c2-b838-4490-a198-489ff809e694)
+![BurndowChart](https://github.com/mfguatavauni/vinilos202412/assets/142758558/8c8e5a56-f14b-4bc9-ac3c-f8c78d63a39a)
+
 
 ## Perfilamiento
 
