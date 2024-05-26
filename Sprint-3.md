@@ -105,7 +105,7 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 * Se ejecuta sobre el dispositivo Xiomi M8 lite
 * Se revisa sobre todo el aplicativo y se realiza el siguiente informe por pantalla:
 
-[Ver informe](/wiki/Sprint-3#informe-accessibility-scanner)
+[Ver informe](https://github.com/mfguatavauni/vinilos202412/wiki/Informe-Accessibility-Scanner)
 
 
 ## Retrospectiva
