@@ -105,7 +105,8 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 * Se ejecuta sobre el dispositivo Xiomi M8 lite
 * Se revisa sobre todo el aplicativo y se realiza el siguiente informe por pantalla:
 
-[report1.txt](https://github.com/mfguatavauni/vinilos202412/files/15445922/report1.txt)
+Pantalla 1:
+![screen1](https://github.com/mfguatavauni/vinilos202412/assets/142179438/0291aee3-17b7-4413-84a9-feca47fdd535)
 No hay sugerencias
 
 ## Retrospectiva
