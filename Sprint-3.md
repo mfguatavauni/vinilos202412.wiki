@@ -103,7 +103,8 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 
 ## Informe Accessibility Scanner
 * Se ejecuta sobre el dispositivo Xiomi M8 lite
-* Se revisa sobre todo el aplicativo y se realiza el siguiente informe por pantalla:
+* Se realiza la navegación sobre todo el app
+* Se identifican las mejoras propuestas por el app
 
 [Ver informe](https://github.com/mfguatavauni/vinilos202412/wiki/Informe-Accessibility-Scanner)
 
