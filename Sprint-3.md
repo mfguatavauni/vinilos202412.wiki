@@ -100,7 +100,8 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 * Se eliminan layout anidados
 * Se eliminan mensajes “hardCode”
 
-
+## Informe Accessibility Scanner
+* Se ejecuta sobre el 
 
 ## Retrospectiva
 
