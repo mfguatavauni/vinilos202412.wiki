@@ -101,7 +101,8 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 * Se eliminan mensajes “hardCode”
 
 ## Informe Accessibility Scanner
-* Se ejecuta sobre el 
+* Se ejecuta sobre el dispositivo Xiomi M8 lite
+* 
 
 ## Retrospectiva
 
