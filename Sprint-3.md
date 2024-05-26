@@ -5,7 +5,7 @@
 
 ## APK
 
-[Vínculo](https://uniandes-my.sharepoint.com/:u:/g/personal/j_pardog_uniandes_edu_co/EcafOaoc1FhLpJLVVyFoafkBgNLf9V1oMDrFHSqqHyfqGA?e=9xSGh6)
+[Vínculo](https://uniandes-my.sharepoint.com/:f:/g/personal/j_pardog_uniandes_edu_co/Err-UpOS0fFMo-yzsbuuvGgBYDmsAKbmFdFXeGpr4OVDdA?e=SMCXxH)
 Recuerde previamente iniciar sesión con una cuenta UniAndes.
 
 ## Historias de Usuario
