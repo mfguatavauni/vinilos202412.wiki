@@ -1,7 +1,7 @@
 ## Evidencias de las reuniones
 
 * [Semana 7](https://youtu.be/aRJ1y1V7jCc)
-* [Semana 8]()
+* [Semana 8](https://youtu.be/XenLchqXFBs)
 
 ## APK
 
@@ -111,4 +111,4 @@ Se realiza el siguiente análisis comparativo con los perfilamientos realizados 
 
 ## Retrospectiva
 
-* [Vínculo]()
+* [Vínculo](https://youtu.be/4yut4PRZwos)
